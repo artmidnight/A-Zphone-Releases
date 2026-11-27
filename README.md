@@ -15,7 +15,8 @@ A small, fast SIP softphone for Windows call-centre floors, by **Art Midnight**.
 
 ## Getting started
 1. Open `A-Zphone.exe` and paste your **licence key** (from Art Midnight). An office key works on every PC: paste
-   the same key on each one.
+   the same key on each one. If Windows Firewall asks, click **Allow** (private networks): office keys use it to
+   count the seats in use.
 2. Click the gear and enter your SIP account (user name, password, domain). Click **Save & Connect**.
 3. Type a number and press **Enter**, or click **Call**.
 
