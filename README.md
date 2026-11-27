@@ -50,4 +50,4 @@ USDT address (TRON network, TRC20 only): `TLU6HakguhCEtb7dpkzppDinqnMR8NPKFs`
 Send only USDT on the TRON (TRC20) network. Other coins or networks will be lost.
 
 ---
-Proprietary - Art Midnight. Contact: devartcaffeine@protonmail.com
+Proprietary - Art Midnight. Contact: devartmidnight@gmail.com
