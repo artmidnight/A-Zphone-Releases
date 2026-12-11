@@ -51,9 +51,6 @@ form remembers its own size.
 - **Protected against SIP attacks**: only your SIP server is listened to (no scanner or ghost calls), flood
   limits, spoof-proof hang-up / transfer, locked audio stream, SHA-256 login
 
-## Files in this repo
-- `revoked.json`: licence keys that have been switched off. AZ-Phone reads it; do not edit it by hand.
-
 ## Support the developer
 If AZ-Phone saves you time, a tip keeps updates coming. Thank you!
 
