@@ -4,7 +4,7 @@
 
 A small, fast SIP softphone for Windows call-centre floors, by **Art Midnight**.
 
-**Download:** get **`AZ-Phone-Setup-1.3.0.exe`** from [Releases](../../releases/latest) and run it (no admin
+**Download:** get the installer **`AZ-Phone-Setup-<version>.exe`** from [Releases](../../releases/latest) and run it (no admin
 rights needed). Prefer no installer? Download `A-Zphone.exe` instead: put it anywhere and open it.
 AZ-Phone offers **Update now / Update later** by itself when a new version is out, and never during a call.
 
@@ -34,7 +34,7 @@ form remembers its own size.
 ![Resize freely](docs/azphone-1.3.0-resize.png)
 
 ## Getting started
-1. Run `AZ-Phone-Setup-1.3.0.exe`, then open **AZ-Phone** from the Start menu.
+1. Run `AZ-Phone-Setup-<version>.exe` (it adds a desktop shortcut and a Start menu entry), then open **AZ-Phone** from the Start menu.
 2. Paste your **licence key** (from Art Midnight). An office key works on every PC: paste the same key on each
    one. If Windows Firewall asks, click **Allow** (private networks): office keys use it to count the seats in use.
 3. The account setup opens by itself: enter your SIP account (user name, password, domain) and click
